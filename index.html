@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W-zeke | Personal Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="noise"></div>
+    <div class="scanline"></div>
+
+    <div class="container">
+        <header class="terminal-header">
+            <div class="terminal-bar">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="terminal-title">w-zeke@blog:~</span>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+                <div class="ascii-art">
+<pre>
+ __          __        _          _
+ \ \        / /       | |        | |
+  \ \  /\  / /___ ____| | _____  | |__
+   \ \/  \/ / __|_  /| |/ / _ \ | / /
+    \  /\  / (__ / / |   |  __/ |  <
+     \/  \/ \___/___||_|\_\___| |_|\_\
+</pre>
+                </div>
+                <div class="welcome-text">
+                    <span class="prompt">user@w-zeke:~$ </span>
+                    <span class="command">whoami</span>
+                </div>
+                <div class="output" id="typewriter-output"></div>
+                <div class="help-hint">
+                    <span class="dim">输入 </span><span class="cmd-highlight">help</span><span class="dim"> 查看可用命令 | 输入 </span><span class="cmd-highlight">clear</span><span class="dim"> 清屏</span>
+                </div>
+                <div class="command-line" id="command-line">
+                    <span class="prompt">user@w-zeke:~$ </span>
+                    <input type="text" id="terminal-input" autofocus autocomplete="off" spellcheck="false">
+                </div>
+                <div id="command-history"></div>
+            </div>
+        </header>
+
+        <main class="content-sections">
+            <section id="about" class="section">
+                <h2 class="section-title">
+                    <span class="hash">#</span> ABOUT ME
+                </h2>
+                <div class="section-content">
+                    <p>
+                        <span class="tag">[ Full-stack Engineer | Designer ]</span>
+                    </p>
+                    <p class="quote">"Forge ahead bravely against all uncertainties."</p>
+                    <p class="description">
+                        Welcome to my personal corner of the internet. <br>
+                        I'm passionate about building beautiful, functional web experiences.
+                        Always exploring, always learning.
+                    </p>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">📍 Location</span>
+                            <span class="info-value">-- 待设置 --</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">🎓 Education</span>
+                            <span class="info-value">-- 待设置 --</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">💼 Role</span>
+                            <span class="info-value">Full-stack Developer</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="work" class="section">
+                <h2 class="section-title">
+                    <span class="hash">#</span> MY WORK
+                </h2>
+                <div class="section-content">
+                    <p class="work-intro">
+                        <span class="tag">[ Senior Sleep Engineer 🛌 | Full-stack Developer ]</span>
+                    </p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Vue</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+                    <div class="projects-grid" id="projects-grid">
+                        <p class="placeholder-text">-- 项目稍后更新 --</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="blog" class="section">
+                <h2 class="section-title">
+                    <span class="hash">#</span> BLOG
+                </h2>
+                <div class="section-content">
+                    <div class="blog-list" id="blog-list">
+                        <p class="placeholder-text">-- 博客文章稍后更新 --</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="hobbies" class="section">
+                <h2 class="section-title">
+                    <span class="hash">#</span> HOBBIES & INTERESTS
+                </h2>
+                <div class="section-content">
+                    <p class="placeholder-text">-- 稍后更新 --</p>
+                </div>
+            </section>
+
+            <section id="contact" class="section">
+                <h2 class="section-title">
+                    <span class="hash">#</span> CONTACT
+                </h2>
+                <div class="section-content">
+                    <div class="contact-links">
+                        <a href="mailto:1163656520@qq.com" class="contact-link" target="_blank">
+                            <span class="contact-icon">📧</span>
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">1163656520@qq.com</span>
+                        </a>
+                        <a href="https://github.com/W-zeke" class="contact-link" target="_blank" rel="noopener">
+                            <span class="contact-icon">🐙</span>
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-value">github.com/W-zeke</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 W-zeke | Built with ❤️</p>
+            <p class="footer-dim">user@w-zeke:~$ <span class="blink">█</span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
